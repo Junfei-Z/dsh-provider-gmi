@@ -16,9 +16,9 @@ Run **DeepSeek Harness (DSH)** agents on models served by **[GMI Cloud](https://
 - 🪶 **Zero code inside DSH**: a declarative bundle patch for DSH's stock `llm-pi-ai` adapter, so nothing runs in your agent's process
 
 <p align="center">
-  <img src="docs/images/session.png" width="720" alt="DeepSeek Harness fixing a failing test with Kimi K2.7 Code served by GMI Cloud">
+  <a href="docs/video/dsh-provider-gmi-launch.mp4"><img src="docs/video/preview.gif" width="720" alt="Preview of the dsh-provider-gmi launch video"></a>
 </p>
-<p align="center"><i>A real <code>dsh headless</code> run on the <code>gmi</code> route: the agent runs the tests, reads the code, edits it and re-runs the tests to green.</i></p>
+<p align="center"><i>▶ <a href="docs/video/dsh-provider-gmi-launch.mp4">Watch the 75-second launch video</a> (1080p, English voiceover, captions). It was made with <a href="https://github.com/Junfei-Z/gmi-reel">gmi-reel</a>, so the script, voice, music and b-roll all come from models on GMI Cloud.</i></p>
 
 ## Quick start
 
@@ -138,6 +138,11 @@ On 2026-11-28, with DeepSeek Harness `0.2.2-rc.5`, the package was installed thr
 | GLM-5.3 | off | inspect + test → edit → test | tests pass |
 
 The doctor passed 16/16 model × reasoning-level checks on the same day ([screenshot](docs/images/doctor.png)).
+
+<p align="center">
+  <img src="docs/images/session.png" width="720" alt="DeepSeek Harness fixing a failing test with Kimi K2.7 Code served by GMI Cloud">
+</p>
+<p align="center"><i>The Kimi K2.7 Code run from the table above: the agent runs the tests, reads the code, edits it and re-runs the tests to green.</i></p>
 
 ## Troubleshooting
 

@@ -16,9 +16,9 @@
 - 🪶 **DSH 进程里零代码**：纯声明式的 bundle patch，配置的是 DSH 自带的 `llm-pi-ai` 适配器
 
 <p align="center">
-  <img src="docs/images/session.png" width="720" alt="DeepSeek Harness 用 GMI Cloud 上的 Kimi K2.7 Code 修复失败的测试">
+  <a href="docs/video/dsh-provider-gmi-launch.mp4"><img src="docs/video/preview.gif" width="720" alt="dsh-provider-gmi 发布视频预览"></a>
 </p>
-<p align="center"><i>一次真实的 <code>dsh headless</code> 运行（<code>gmi</code> 路由）：智能体跑测试、读代码、改代码、再跑测试直到全绿。</i></p>
+<p align="center"><i>▶ <a href="docs/video/dsh-provider-gmi-launch.mp4">观看 75 秒发布视频</a>（1080p、英文配音、字幕）。视频由 <a href="https://github.com/Junfei-Z/gmi-reel">gmi-reel</a> 制作，脚本、配音、配乐和空镜都来自 GMI Cloud 上的模型。</i></p>
 
 ## 快速开始
 
@@ -137,6 +137,11 @@ npx dsh-provider-gmi [doctor|models] [选项]
 | GLM-5.3 | off | 查看并测试 → 修改 → 测试 | 测试通过 |
 
 同一天 doctor 16/16 项模型 × 推理档位检查全部通过（[截图](docs/images/doctor.png)）。
+
+<p align="center">
+  <img src="docs/images/session.png" width="720" alt="DeepSeek Harness 用 GMI Cloud 上的 Kimi K2.7 Code 修复失败的测试">
+</p>
+<p align="center"><i>上表中 Kimi K2.7 Code 那次运行：智能体跑测试、读代码、改代码、再跑测试直到全绿。</i></p>
 
 ## 排错
 
